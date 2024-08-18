@@ -1,6 +1,6 @@
 # HOME Wiky
 > ### indice generale dei progetti in sviluppo
-> > > * MENU_00 : Template funzioni comuni di menu e pagine web
+>MENU_00 : Template funzioni comuni di menu e pagine web
 
 # PUNTI DA SVILUPPARE
 ## HTML:
