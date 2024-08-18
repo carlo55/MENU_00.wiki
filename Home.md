@@ -13,7 +13,7 @@ MENU_00 wiki!
 * CHIAVE UNIVOCA
 * AGGIUNGI RECORD
 * CANCELLA RECORD
-# ANDROID:
+##  ANDROID:
 > * Micro funzioni x Kayak:
 > * Velocità e accelerazione con output audio
 > * Start/stop Velocità media, max Distanza
